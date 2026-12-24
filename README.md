@@ -11,6 +11,7 @@ Search `index.html` for `class="tc"` to find each yellow label:
 - Services offered, and the examples for corporate, commercial and residential customers
 - Andrew's story
 - Registration number, photos of jobs and customer reviews
+- That 073 707 8958 is on WhatsApp. The number is set in the `wa.me` links and in `WA` in the script
 - Working hours, emergency call-outs and areas covered
 
 Andrew should also check the "what to do first" steps, under `FIX` in the script.
